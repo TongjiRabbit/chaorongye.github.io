@@ -1,5 +1,5 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am an undergraduate student at the School of Electronic and Information Engineering, Tongji University, majoring in Microelectronics Science and Engineering.
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+My research interests lie in intelligent communications and networking, and machine learning. I have experience in deep learning-based waveform design, LLM visual reasoning, and robotic rehabilitation systems.
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+I have published at IJCNN 2026, filed two Chinese patents, and won national-level awards in academic competitions including the Challenge Cup (Grand Prize) and the China Robot and AI Competition (First Prize).

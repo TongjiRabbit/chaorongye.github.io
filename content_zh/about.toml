@@ -3,9 +3,9 @@ title = "关于我"
 
 [profile]
 research_interests = [
-  "计算物理",
-  "数学原理",
-  "定理证明"
+  "智能通信与网络",
+  "机器学习",
+  "信号处理"
 ]
 
 [[sections]]
@@ -17,7 +17,7 @@ title = "关于我"
 [[sections]]
 id = "featured_publications"
 type = "publications"
-title = "精选论文"
+title = "代表论文"
 filter = "selected"
 limit = 5
 
