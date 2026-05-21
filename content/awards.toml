@@ -1,27 +1,39 @@
 type = "card"
 title = "Awards"
-description = "Honors and awards I have received."
+description = "Academic competitions and honors."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2025"
-content = "Description of the award."
+title = "Challenge Cup National College Student Academic Competition (19th)"
+subtitle = "National Grand Prize (2nd Person in Charge)"
+date = "2025-11"
+content = "National-level grand prize for academic science and technology works."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "China Robot and Artificial Intelligence Competition (27th)"
+subtitle = "National First Prize (1st Person in Charge)"
+date = "2025-08"
+content = "First prize in the national finals for robot-related research."
+
+[[items]]
+title = "Global Campus AI Algorithm Competition (7th)"
+subtitle = "National First Prize (1st Person in Charge)"
+date = "2025-12"
+content = "First prize in the national finals for AI algorithm research."
+
+[[items]]
+title = "Tongji University First-Class Academic Scholarship"
+subtitle = "Tongji University"
 date = "2024"
-content = "Description of the award."
+content = "Awarded for outstanding academic performance (GPA: 86.5/100, Rank: 10/83)."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
+title = "Tongji University Scientific Innovation Scholarship"
+subtitle = "Tongji University"
+date = "2024"
+content = "Awarded for scientific research achievements."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+title = "Tongji University Social Activity Scholarship"
+subtitle = "Tongji University"
+date = "2024"
+content = "Awarded for active participation in social activities."
