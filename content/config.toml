@@ -13,7 +13,7 @@ avatar = "/bio.jpg"
 [social]
 email = "yechaorong@tongji.edu.cn"
 location = "Shanghai, China"
-github = "https://github.com/chaorongye"
+github = "https://github.com/TongjiRabbit"
 
 [features]
 enable_likes = false
